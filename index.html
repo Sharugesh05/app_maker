@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>APK Store</title>
+
+    <link rel="stylesheet"
+        href="style.css">
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href=
+"https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header class="topbar">
+
+        <div class="logo-area">
+
+            <div class="logo">
+                A
+            </div>
+
+            <h1>APP MAKER</h1>
+
+        </div>
+
+        <input
+            type="text"
+            placeholder="Search apps..."
+            class="search-bar"
+            id="searchInput">
+
+    </header>
+
+
+    <section class="hero">
+
+        <h2>
+            Discover Amazing Apps
+        </h2>
+
+        <p>
+            Upload and share APKs
+            like a real app store.
+        </p>
+
+    </section>
+
+
+    <section class="upload-section">
+
+        <h3>Upload App</h3>
+
+        <input
+            type="text"
+            id="appName"
+            placeholder="App Name">
+
+        <input
+            type="text"
+            id="publisherName"
+            placeholder="Publisher Name">
+
+        <textarea
+            id="appDescription"
+            placeholder="App Description"></textarea>
+
+        <input
+            type="file"
+            id="fileInput">
+
+        <button onclick="uploadAPK()">
+            Upload APK
+        </button>
+
+        <p id="status"></p>
+
+    </section>
+
+
+    <section class="apps-section">
+
+        <div class="section-title">
+            <h2>Apps</h2>
+        </div>
+
+        <div id="download"
+            class="apps-grid">
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
